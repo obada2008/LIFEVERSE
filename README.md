@@ -41,5 +41,6 @@ Progress is saved in the browser (`localStorage`, key `lifeverse.v1`). It is not
 ## Limitations
 Content is general educational guidance written for this project and is not yet mapped to an official course textbook. There are no cited references yet; they must be added from real sources. One scenario question per skill. Not medical or emergency advice. Not endorsed by any university.
 
+
 ## Suggested demo (5 minutes)
 1. Press **Guided tour** and show the four sections. 2. Switch to Arabic. 3. Open Crisis Management and answer the question. 4. Run the Crisis Room. 5. Try the Decision Arena sliders. 6. Show Progress and the radar. 7. Mention the limitations and future work.
